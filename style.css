@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;400;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-position: center;
+    background-size: cover;   /* fills screen properly */
+    background-repeat: no-repeat;
+    height: 100vh;            /* full screen height */
+    min-height: 650px;        /* preserve desktop look */
+    position: relative;
+    background-image: url(ASSETS/IMAGES/bg\ net.jpg);
+}
+
+.main .box {
+    height: 100%;
+    width: 100%;
+    opacity: 0.69;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    max-width: 90vw;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+    display: flex;
+    height: 100px;
+    padding: 0 20px;
+}
+
+nav img {
+    width: 250px;
+    height: auto;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: 'Martel Sans', sans-serif;
+    height: calc(100% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 5px;
+    padding: 0 30px;
+    text-align: center;
+}
+
+.hero> :nth-child(1) {
+    font-weight: 900;
+    font-size: 45px;
+    display: block;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 550;
+    font-size: 25px;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.separation {
+    height: 7px;
+    background-color: rgb(66, 66, 66);
+}
+
+.btn {
+    padding: 3px 8px;
+    background-color: rgba(248, 243, 243, 0.021);
+    color: white;
+    border-radius: 7px;
+    border: 1px solid;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    border-radius: 7px;
+    font-size: 23px;
+    font-weight: 400;
+    height: 55px;
+    border-color: black;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+    border-radius: 6px;
+}
+
+.em {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+input[type="text"] {
+    height: 47px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 7px;
+    background-color: rgba(23, 23, 23, 0.7);
+    padding: 2px 10px;
+    border: 1px solid rgba(246, 238, 238, 0.7);
+    color: white;
+}
+
+input::placeholder {
+    font-size: 18px;
+    color: white;
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.secImg {
+    position: relative;
+}
+
+.secImg img {
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 10;
+}
+
+.secImg video {
+    top: 51px;
+    right: 0;
+    position: absolute;
+    max-width: 100%;
+    height: auto;
+}
+
+section.first>div {
+    display: flex;
+    flex-direction: column;
+}
+
+section.first>div :nth-child(1) {
+    font-size: 43px;
+    font-weight: bold;
+}
+
+section.first>div :nth-child(2) {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.second {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+section.second>div :nth-child(1) {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+section.second>div :nth-child(2) {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.second img {
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 10;
+}
+
+.fourth {
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+section.fourth>div :nth-child(1) {
+    font-size: 30px;
+    font-weight: bold;
+    align-items: center;
+}
+
+section.fourth>div :nth-child(2) {
+    font-size: 20px;
+    font-weight: 400;
+    align-items: center;
+}
+
+.fourth img {
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 10;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.secImg2 {
+    position: relative;
+}
+
+.secImg2 img {
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 10;
+}
+
+.faqbox {
+    display: flex;
+    background-color: #2d2d2d;
+    padding: 24px;
+    max-width: 60vw;
+    justify-content: space-between;
+    margin: 30px auto;
+    cursor: pointer;
+    font-size: 24px;
+    border-color: black;
+    border-radius: 4px;
+    transition: all 0.3s ease-in-out;
+}
+
+.faq h2 {
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-size: 45px;
+}
+
+.faq {
+    background-color: black;
+    color: white;
+    padding: 34px;
+}
+
+.faqbox:hover {
+    background-color: red;
+}
+
+.questions {
+    text-align: center;
+    color: white;
+    padding: 34px 0;
+}
+
+/* ================= RESPONSIVE FIXES ================= */
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Hero input responsive */
+.em input[type="text"] {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* ============ MEDIA QUERIES ============ */
+@media (max-width: 1024px) {
+    .hero > :nth-child(1) {
+        font-size: 35px;
+    }
+    .hero > :nth-child(2) {
+        font-size: 20px;
+    }
+    .hero > :nth-child(3) {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    nav img {
+        width: 180px;
+    }
+    .btn-red {
+        font-size: 18px;
+        height: 45px;
+    }
+    .faqbox {
+        max-width: 90vw;
+        font-size: 20px;
+    }
+    .first, .second, .fourth {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero > :nth-child(1) {
+        font-size: 24px;
+    }
+    .hero > :nth-child(2),
+    .hero > :nth-child(3) {
+        font-size: 16px;
+    }
+    .em {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .em input[type="text"] {
+        max-width: 90%;
+    }
+    .btn-red {
+        width: 90%;
+    }
+    .faq h2 {
+        font-size: 28px;
+    }
+}
